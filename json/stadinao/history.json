@@ -978,5 +978,19 @@
       "siteSettingsFlat": 64
     },
     "filename": "report-stadinao-2026-12-01T04:26:50.163Z.json"
+  },
+  {
+    "timeStamp": "2026-12-02T04:26:28.025Z",
+    "summary": {
+      "total": 22,
+      "compliant": 22,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "46.327s",
+      "siteSettingsFlat": 64
+    },
+    "filename": "report-stadinao-2026-12-02T04:26:28.025Z.json"
   }
 ]
