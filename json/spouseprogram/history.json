@@ -740,5 +740,19 @@
       "siteSettingsFlat": 37
     },
     "filename": "report-spouseprogram-2026-12-02T17:49:20.165Z.json"
+  },
+  {
+    "timeStamp": "2026-12-03T04:24:54.757Z",
+    "summary": {
+      "total": 21,
+      "compliant": 21,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "38.569s",
+      "siteSettingsFlat": 37
+    },
+    "filename": "report-spouseprogram-2026-12-03T04:24:54.757Z.json"
   }
 ]
