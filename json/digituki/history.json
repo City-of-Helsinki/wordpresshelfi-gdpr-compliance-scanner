@@ -754,5 +754,19 @@
       "siteSettingsFlat": 84
     },
     "filename": "report-digituki-2026-12-03T04:22:56.826Z.json"
+  },
+  {
+    "timeStamp": "2026-12-04T04:25:54.010Z",
+    "summary": {
+      "total": 30,
+      "compliant": 24,
+      "nonCompliant": 6,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "56.012s",
+      "siteSettingsFlat": 84
+    },
+    "filename": "report-digituki-2026-12-04T04:25:54.010Z.json"
   }
 ]

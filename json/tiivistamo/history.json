@@ -754,5 +754,19 @@
       "siteSettingsFlat": 34
     },
     "filename": "report-tiivistamo-2026-12-03T04:27:03.617Z.json"
+  },
+  {
+    "timeStamp": "2026-12-04T04:30:11.622Z",
+    "summary": {
+      "total": 21,
+      "compliant": 21,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "45.061s",
+      "siteSettingsFlat": 34
+    },
+    "filename": "report-tiivistamo-2026-12-04T04:30:11.622Z.json"
   }
 ]
