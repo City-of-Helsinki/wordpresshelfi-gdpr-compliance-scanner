@@ -1090,5 +1090,19 @@
       "siteSettingsFlat": 64
     },
     "filename": "report-stara-2026-12-04T04:29:25.557Z.json"
+  },
+  {
+    "timeStamp": "2026-12-05T04:20:39.925Z",
+    "summary": {
+      "total": 12,
+      "compliant": 12,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "37.116s",
+      "siteSettingsFlat": 64
+    },
+    "filename": "report-stara-2026-12-05T04:20:39.925Z.json"
   }
 ]

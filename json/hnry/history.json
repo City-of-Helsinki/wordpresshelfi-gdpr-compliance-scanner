@@ -768,5 +768,19 @@
       "siteSettingsFlat": 27
     },
     "filename": "report-hnry-2026-12-04T04:26:34.421Z.json"
+  },
+  {
+    "timeStamp": "2026-12-05T04:17:53.037Z",
+    "summary": {
+      "total": 27,
+      "compliant": 27,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "37.727s",
+      "siteSettingsFlat": 27
+    },
+    "filename": "report-hnry-2026-12-05T04:17:53.037Z.json"
   }
 ]
