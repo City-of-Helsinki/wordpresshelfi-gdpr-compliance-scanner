@@ -1174,5 +1174,19 @@
       "siteSettingsFlat": 64
     },
     "filename": "report-arbis-2026-12-09T10:27:14.546Z.json"
+  },
+  {
+    "timeStamp": "2026-12-09T11:00:58.127Z",
+    "summary": {
+      "total": 12,
+      "compliant": 12,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "42.995s",
+      "siteSettingsFlat": 64
+    },
+    "filename": "report-arbis-2026-12-09T11:00:58.127Z.json"
   }
 ]
