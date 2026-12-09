@@ -2350,5 +2350,19 @@
       "siteSettingsFlat": 64
     },
     "filename": "report-wordpressohjeet-2026-12-09T04:28:00.907Z.json"
+  },
+  {
+    "timeStamp": "2026-12-09T10:35:48.636Z",
+    "summary": {
+      "total": 52,
+      "compliant": 52,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 6,
+      "failedUrls": 0,
+      "timing": "2m 9.71s",
+      "siteSettingsFlat": 64
+    },
+    "filename": "report-wordpressohjeet-2026-12-09T10:35:48.636Z.json"
   }
 ]
