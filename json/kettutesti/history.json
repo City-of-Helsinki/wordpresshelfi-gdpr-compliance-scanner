@@ -866,5 +866,19 @@
       "siteSettingsFlat": 29
     },
     "filename": "report-kettutesti-2026-12-09T11:03:46.069Z.json"
+  },
+  {
+    "timeStamp": "2026-12-09T15:07:54.274Z",
+    "summary": {
+      "total": 18,
+      "compliant": 18,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "37.355s",
+      "siteSettingsFlat": 29
+    },
+    "filename": "report-kettutesti-2026-12-09T15:07:54.274Z.json"
   }
 ]
