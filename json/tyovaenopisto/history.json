@@ -1482,5 +1482,19 @@
       "siteSettingsFlat": 64
     },
     "filename": "report-tyovaenopisto-2026-12-30T04:20:54.460Z.json"
+  },
+  {
+    "timeStamp": "2026-12-31T04:22:32.610Z",
+    "summary": {
+      "total": 12,
+      "compliant": 12,
+      "nonCompliant": 0,
+      "warnings": 0,
+      "urls": 3,
+      "failedUrls": 0,
+      "timing": "44.537s",
+      "siteSettingsFlat": 64
+    },
+    "filename": "report-tyovaenopisto-2026-12-31T04:22:32.610Z.json"
   }
 ]
